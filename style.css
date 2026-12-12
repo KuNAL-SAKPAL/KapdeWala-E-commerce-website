@@ -57,8 +57,8 @@ button.normal{
   font-size: 14px;
   font-weight: 600;
   padding: 15px 30px;
-  color: #E1BEE7;
-  background-color: #F8BBD0;
+  color: white;
+  background-color: #e63946;
   border-radius: 4px;
   cursor: pointer;
   border: none;
@@ -87,7 +87,7 @@ body {
   align-items: center;
   justify-content: space-between;
   padding: 20px 60px;
-  background: #edb0b0;
+  background: #FAF9F6;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
   z-index: 999;
   position: sticky;
@@ -98,7 +98,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-}
+} 
 #navbar li{
   list-style: none;
   padding: 0 20px;
@@ -113,7 +113,7 @@ body {
 #navbar li a:hover,
 #navbar li a.active {
   font-size: 17px;
-  color: #36073e;
+  color: #b81e1e;
 }
 #navbar li a.active::after,
 #navbar li a:hover::after {
@@ -142,12 +142,12 @@ body {
 /* ------------------------------------------------------home page-------------------------------------------------------------- */
 
 #hero{
-  background-image: url("/Photos/P2.png");
+  background-image: url("/Photos/Hero1.jpg");
   height:90vh;
   width:100%;
   background-size: cover;
   background-position: top 25% right 0;
-  padding: 0 80px;
+  padding: 0 60px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -157,12 +157,12 @@ body {
   padding-bottom: 15px;
 }
 #hero h1{
-  color: #E1BEE7;
+  color: #801818;
 }
 #hero button{
   background-image: url("img/button.png");
-  background-color: transparent;
-  color: #E1BEE7;
+  background-color: #e63946;
+  color: white;
   border: 0;
   padding: 14px 80px 14px 65px;
   background-repeat: no-repeat;
@@ -310,7 +310,7 @@ body {
 }
 
 #banner .normal {
-    color: #26032d;
+    color: #ffffff;
 }
 
 #banner h6{
@@ -329,8 +329,8 @@ body {
 }
 
 #banner button:hover{
-  background-color: #E1BEE7;
-  color: #fff;
+  background-color: rgb(1, 1, 1);
+  color: white;
 }
 
 #sm-banner{
@@ -387,14 +387,14 @@ body {
 }
 
 #sm-banner .banner-box2:hover button{
-  background-color: #E1BEE7;
-  border: 1px solid #E1BEE7;
+  background-color: #e63946;
+  border: 1px solid #e63946;
 }
 
 
 #sm-banner .banner-box:hover button{
-  background-color: #E1BEE7;
-  border: 1px solid #E1BEE7;
+  background-color: #e63946;
+  border: 1px solid #e63946;
 }
 
 #banner3{
