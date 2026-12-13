@@ -166,9 +166,15 @@ body {
   border: 0;
   padding: 14px 80px 14px 65px;
   background-repeat: no-repeat;
+  border-radius: 4px;
   cursor: pointer;
   font-weight: 700;
   font-size: 15px;
+  margin-bottom: 110px; 
+}
+#hero button:hover{
+  background-color: #000000;
+  color: white;
 }
 .sec-1{
   padding: 40px 0 0 80px;
